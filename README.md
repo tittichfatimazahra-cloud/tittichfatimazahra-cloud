@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Fatima Zahra 👋
 
-<!--
-**tittichfatimazahra-cloud/tittichfatimazahra-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Artificial Intelligence student at Ibn Tofail University (graduating 2027),
+passionate about turning data into useful insights.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- Machine learning projects with Scikit-learn
+- Data analysis and visualization with Pandas & Matplotlib
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech stack
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+## 📂 Projects
+- [House Price Prediction](link) – Random Forest vs. baseline model
+- [Student Performance Analysis](link) – Pandas + Matplotlib
+- [Student Academic Performance Prediction](link)
+
+## 🌱 Community
+DigiGirlz 2026 Coordinator · Enactus Project Member
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/tittich-fatima-zahra/) · tittichfatima1606@gmail.com
